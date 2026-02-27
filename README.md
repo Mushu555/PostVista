@@ -1,70 +1,65 @@
-# Getting Started with Create React App
+PostVista is a clean and responsive React application that fetches blog posts from a public REST API and displays them in a modern card-based layout. The project demonstrates core React concepts such as Hooks, API integration, conditional rendering, and responsive UI design.
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+🚀 Features
 
-## Available Scripts
+Fetches real-time data from a public REST API
 
-In the project directory, you can run:
+Displays content in a responsive grid layout
 
-### `npm start`
+Handles Loading and Error states gracefully
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Clean and minimal UI
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Fully responsive across devices
 
-### `npm test`
+Built using functional components and React Hooks
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+🛠️ Technologies Used
 
-### `npm run build`
+React.js
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+JavaScript (ES6+)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+CSS3 (Responsive Grid)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Fetch API
 
-### `npm run eject`
+📡 API Used
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+JSONPlaceholder Public API
+https://jsonplaceholder.typicode.com/
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+📂 Project Structure
+src/
+ ├── App.js
+ ├── App.css
+ └── index.js
+⚙️ Installation & Setup
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Clone the repository
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Run npm install
 
-## Learn More
+Start the development server:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+npm start
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+The app will run on http://localhost:3000
 
-### Code Splitting
+🎯 Learning Objectives
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+This project helps understand:
 
-### Analyzing the Bundle Size
+useState and useEffect Hooks
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Fetching data from APIs
 
-### Making a Progressive Web App
+Conditional rendering in React
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Managing loading and error states
 
-### Advanced Configuration
+Responsive UI layout using CSS Grid
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+🌟 Why This Project Matters
 
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+PostVista demonstrates how to build a real-world React application that communicates with external APIs while maintaining clean architecture and user-friendly design. It is ideal for beginners, portfolio projects, and interview demonstrations.
